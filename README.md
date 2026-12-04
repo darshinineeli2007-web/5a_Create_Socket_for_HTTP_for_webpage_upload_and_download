@@ -1,10 +1,10 @@
 # 5A - Create Socket for HTTP for Webpage Upload and Download
 
 ## NAME
-KABELAN G K
+Neeli darshini
 
 ## REGISTER NUMBER
-212224110027
+212225230200
 
 ## AIM
 To write a Python program for socket for HTTP for webpage upload and download.
